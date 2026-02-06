@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Resume Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PDF Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Smart Resume Generator</h1>
+        <p>Create a professional resume in minutes</p>
+    </header>
+
+    <div class="container">
+        <!-- FORM -->
+        <div class="form-section">
+            <h2>Enter Your Details</h2>
+
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="text" id="role" placeholder="Job Title">
+            <input type="email" id="email" placeholder="Email">
+            <input type="text" id="phone" placeholder="Phone Number">
+
+            <textarea id="summary" placeholder="Professional Summary"></textarea>
+            <textarea id="skills" placeholder="Skills (comma separated)"></textarea>
+            <textarea id="experience" placeholder="Experience"></textarea>
+
+            <!-- Internship -->
+            <textarea id="internship" placeholder="Internship / Training"></textarea>
+
+            <textarea id="education" placeholder="Education"></textarea>
+
+            <!-- Declaration -->
+            <textarea id="declaration" placeholder="Declaration"></textarea>
+
+            <button onclick="generateResume()">Generate Resume</button>
+            <button class="download" onclick="downloadPDF()">Download PDF</button>
+        </div>
+
+        <!-- RESUME PREVIEW -->
+        <div class="preview-section">
+    <div id="resume">
+    
+        <div class="resume-header">
+            <h1 id="r-name">Your Name</h1>
+            <h3 id="r-role">Your Job Title</h3>
+    
+            <p><strong>Email:</strong> <span id="r-email"></span></p>
+            <p><strong>Phone:</strong> <span id="r-phone"></span></p>
+        </div>
+    
+        <div class="resume-section">
+            <h2>Summary</h2>
+            <p id="r-summary"></p>
+        </div>
+    
+        <div class="resume-section">
+            <h2>Skills</h2>
+            <ul id="r-skills"></ul>
+        </div>
+    
+        <div class="resume-section">
+            <h2>Experience</h2>
+            <p id="r-experience"></p>
+        </div>
+    
+        <div class="resume-section">
+            <h2>Internship / Training</h2>
+            <p id="r-internship"></p>
+        </div>
+    
+        <div class="resume-section">
+            <h2>Education</h2>
+            <p id="r-education"></p>
+        </div>
+    
+        <div class="resume-section">
+            <h2>Declaration</h2>
+            <p id="r-declaration"></p>
+        </div>
+    
+    </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

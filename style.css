@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.form-section,
+.preview-section {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    flex: 1;
+    min-width: 300px;
+}
+
+.preview-section {
+    overflow-x: auto;
+
+}
+
+/* FORM */
+.form-section h2 {
+    margin-bottom: 15px;
+}
+
+.form-section input,
+.form-section textarea {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    min-height: 80px;
+}
+
+/* BUTTONS */
+button {
+    padding: 10px;
+    width: 100%;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #667eea;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button.download {
+    background: #764ba2;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.resume-header {
+    page-break-after: avoid;
+    margin-bottom: 20px;
+}
+
+.resume-section {
+    page-break-inside: avoid;
+    margin-top: 20px;
+}
+
+.resume-section h2 {
+    page-break-after: avoid;
+}
+
+
+#resume {
+    overflow: visible;
+}
+
+footer {
+    text-align: center;
+    color: #fff;
+    margin-top: 20px;
+}
+
+@media print {
+    body {
+        background: none;
+        padding: 0;
+    }
+
+    .form-section,
+    header,
+    footer {
+        display: none;
+    }
+
+    .preview-section {
+        padding: 0;
+        margin: 0;
+    }
+}
